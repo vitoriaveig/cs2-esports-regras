@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/esic-prohibited-list/"
 fonte_original: ""
-sha256: "6c68ba8329d1a8f5eabc8019a4cc5a50b674e12231a805e90074bf26c9deb170"
+sha256: "58e0e8432edaf491dfca0238add1fd0c85d629f12650695efb70c42bff33ad76"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-16T19:50:17Z"
+baixado_em: "2026-11-23T21:40:20Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 ESIC Prohibited Substance List

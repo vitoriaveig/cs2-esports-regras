@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/code-of-ethics/"
 fonte_original: ""
-sha256: "e9c8b17ac6979810a34e3792483a113b5fa028d8246f1f4ee462dd0571c3fcbd"
+sha256: "bf86d5137065466156795ee59c497a025506e8a9f26f0464d9b267e40bd1f1aa"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-23T21:40:11Z"
+baixado_em: "2026-11-30T22:53:38Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 Code of Ethics

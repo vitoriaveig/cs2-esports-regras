@@ -15,7 +15,7 @@ fonte_original: "https://github.com/ValveSoftware/counter-strike_rules_and_regs"
 sha256: "8ed4d2b35ed61f192ec47092455f4fd331079a77113d1c58e14738027f8f9030"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-30T22:53:35Z"
+baixado_em: "2026-12-07T23:15:43Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 ## Tournament Exceptions

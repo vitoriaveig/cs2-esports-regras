@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/definitions/"
 fonte_original: ""
-sha256: "08f7609af73f0bf51ed3b3fbfeebdc42c04acebf0a11725077052fdf699a7c3c"
+sha256: "bc1512cd9d0662a9d17d7602b9aea6bdea479713d7c42f21a7d8a82cf8522745"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-11-30T22:53:35Z"
+baixado_em: "2026-12-07T23:15:43Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 Definitions

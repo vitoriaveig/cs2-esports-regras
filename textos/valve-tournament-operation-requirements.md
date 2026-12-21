@@ -15,7 +15,7 @@ fonte_original: "https://github.com/ValveSoftware/counter-strike_rules_and_regs"
 sha256: "78232030bf475a9261feedf57a99e5af374f2d46cf0dcc1a7ca0032c7cefc5d4"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-12-15T07:00:47Z"
+baixado_em: "2026-12-21T19:24:56Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 ## Foreword

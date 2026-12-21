@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/anti-corruption-code/"
 fonte_original: ""
-sha256: "52812dcbf92fef131f1b4a667ee303e4b669a4f17a69b2dc21c34b73bbc673fa"
+sha256: "ca8782fbefc07000f94ebb9ab462f5b881bb3915ee7783497dcf17d4101abfa4"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-12-15T07:00:54Z"
+baixado_em: "2026-12-21T19:25:02Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 Anti-Corruption Code

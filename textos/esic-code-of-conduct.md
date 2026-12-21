@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/code-of-conduct/"
 fonte_original: ""
-sha256: "5fb4ccc737dc5038a4d044dd3a39b5916fe71dae4b17097fdf2f9cabba296451"
+sha256: "21cc87213ad98210725c918e361c3e609ff60418f19cd9f12f4c53e538f9caab"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-12-15T07:00:52Z"
+baixado_em: "2026-12-21T19:25:01Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 Code of Conduct

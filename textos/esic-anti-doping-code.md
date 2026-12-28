@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/anti-doping-code/"
 fonte_original: ""
-sha256: "7547cb5a6c1b996e4ef3df4e840598c2e60c9bd52724d09725c80c53677bfe76"
+sha256: "b87158648614590bfce8f1b5ee7923ba61d47c0b8adb1aee7da1b46742b2657d"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-12-21T19:25:04Z"
+baixado_em: "2026-12-28T20:18:28Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 Anti-Doping Code

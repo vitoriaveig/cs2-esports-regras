@@ -12,10 +12,10 @@ procedencia: "Oficial (site da ESIC)"
 acesso: "coletável"
 url: "https://esic.gg/codes/disciplinary-procedure/"
 fonte_original: ""
-sha256: "3a9e5fb2a52c07c91c9825d293340a832f7408d91f16cebb4fafe8cc29a06c36"
+sha256: "e1e42262108b5582f2385cf8d7012e6d3b20982e68b56167825e7da2a168a705"
 paginas: ""
 idioma: "en"
-baixado_em: "2026-12-21T19:25:06Z"
+baixado_em: "2026-12-28T20:18:30Z"
 acervo: "cs2-esports-regras (https://github.com/vitoriaveig/cs2-esports-regras)"
 ---
 Disciplinary Procedure
